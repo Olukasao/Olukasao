@@ -63,6 +63,16 @@ Crio sistemas internos, sites, **apps mobile (Android e iPhone)** e interfaces q
   </tr>
   <tr>
     <td>
+      <h4><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Admission%20Tickets.png" alt="Bilhetes" width="24" height="24" align="center" /> PremiaClub · Campanhas de números da sorte com sorteio auditável</h4>
+      <p>
+        Plataforma multiempresa em que cada fatura paga em dia vira um número da sorte. O sorteio é <strong>verificável por qualquer pessoa</strong>: a lista de números é travada com SHA-256, os ganhadores saem de um gerador criptográfico e o navegador refaz a conta sozinho. Tem carteira do participante, compra de bilhetes de demonstração, página de sorteio ao vivo, "Confira seu número" pelo código do bilhete, Indique um amigo, painel administrativo com auditoria em cadeia HMAC e vitrine de prêmios em 3D. Ambiente de demonstração, sem pagamentos reais.
+      </p>
+      <p><strong>Stack:</strong> Next.js · React 19 · TypeScript · Fastify · Zod · MariaDB · React Three Fiber · three.js · Tailwind · Vitest · Playwright</p>
+      <p><a href="https://github.com/Olukasao/PremiaClub">Ver repositório</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td>
       <h4><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" alt="Notebook" width="24" height="24" align="center" /> Workscape · Plataforma desktop para provedor de internet</h4>
       <p>
         Aplicativo desktop que reúne o dia a dia da operação: chat interno, agenda de técnicos, painel de NOC, ferramentas de rede, <strong>softphone SIP próprio</strong>, assistente de IA (com modelo local opcional) e módulo de cursos com provas e certificados. Atualização automática com <strong>assinatura verificada</strong>, comunicação entre processos validada com Zod, janelas destacáveis e telefone isolado em processo separado.
